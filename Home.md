@@ -1,9 +1,9 @@
-Welcome to the sockethub wiki!
+Welcome to the Sockethub wiki!
 
 ## Installation
 
-Whether you're a sockethub developer, or application developer, you're probably
-going to first have to install sockethub.
+Whether you're a Sockethub developer, or application developer, you're probably
+going to first have to install Sockethub.
 
 * [[Installing Sockethub]]
 
