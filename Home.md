@@ -1,5 +1,7 @@
 Welcome to the Sockethub wiki!
 
+A non-technical [[Abstract]] about Sockethub and unhosted web applications in general.
+
 ## Installation
 
 Whether you're a Sockethub developer, or application developer, you're probably
@@ -23,3 +25,4 @@ going to first have to install Sockethub.
 
 * [[Session]]
 * [[Platforms]]
+
