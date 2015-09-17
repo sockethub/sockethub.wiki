@@ -12,17 +12,18 @@ going to first have to install Sockethub.
 
 ## App Developers
 
-* [[Sockethub Client Overview]]
-* [[Platform Overview]].
+* [[Sockethub Client]]
+* [[Using Platforms]].
 
 
 ## Sockethub Platform Developers
 
 * [[Creating a Platform]]
-
+* [[    Session Object]]
 
 ## Sockethub Developers
 
-* [[Session]]
-* [[Platforms]]
+* [[Sockethub Architecture]]
+* [[Sockethub Internals - Platform]]
+* [[Sockethub Internals - Activity Streams]]
 
