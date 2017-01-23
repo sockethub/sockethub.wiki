@@ -33,15 +33,19 @@ If you want to make changes to your configuration, copy the default config and m
 
 ### Run
 
-  Normally, all you have to do to run sockethub is:
+Normally, all you have to do to run sockethub is:
 
     [~/sockethub]$ bin/sockethub
 
-  However, at least for testing purposes, you may want to run it in debug mode (information logged to console) with examples enabled.
+However, at least for testing purposes, you may want to run it in debug mode (information logged to console) with examples enabled.
 
     [~?sockethub]$ DEBUG=sockethub* bin/sockethub --examples
 
-  Once sockethub is running, assuming examples are enabled, you can visit `http://localhost:10550/examples/` and try out some basic example apps *(under development)*.
+As a shorthand for starting in debug mode, you can also just run:
+
+    npm start
+
+Once sockethub is running, assuming examples are enabled, you can visit `http://localhost:10550/examples/` and try out some basic example apps *(under development)*.
 
 ## Accessing Sockethub
 
