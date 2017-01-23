@@ -1,5 +1,3 @@
-# Installing Sockethub
-
 ## Prerequisites
 
   * redis server
