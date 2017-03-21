@@ -1,4 +1,4 @@
-# Using nginx as reverse proxy for Sockethub
+## Using nginx as reverse proxy for Sockethub
 Here's an example config for running Sockethub in production, using nginx as a reverse proxy server in front of it and Let's Encrypt for TLS:
 
 ```nginx
@@ -32,7 +32,7 @@ server {
 }
 ```
 
-# Using HAProxy as a reverse proxy for Sockethub
+## Using HAProxy as a reverse proxy for Sockethub
 
 This is an example config which uses HAProxy as a reverse proxy to serve websocket connections to Sockethub, with TLS offloading. For clarity I cut out the other website config/proxying (which sends trafic to an nginx instance listening on a different localhost port for each website). This just has the websocket/sockethub specific routing configuration, along with the default settings (some of which may apply when using websockets). 
 
