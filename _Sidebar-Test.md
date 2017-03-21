@@ -1,3 +1,3 @@
 # Config examples
-[HAProxy]
-[nginx]
+* [HAProxy(haproxy)]
+* [nginx(nginx)]
