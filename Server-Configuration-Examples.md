@@ -1,3 +1,4 @@
+# Using nginx as reverse proxy for Sockethub
 Here's an example config for running Sockethub in production, using nginx as a reverse proxy server in front of it and Let's Encrypt for TLS:
 
 ```nginx
