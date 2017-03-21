@@ -1,1 +1,3 @@
-This is a test Sidebar
+# Config examples
+[HAProxy]
+[nginx]
