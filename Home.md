@@ -13,7 +13,7 @@ going to first have to install Sockethub.
 ## App Developers
 
 * [[Sockethub Client]]
-* [[Using Platforms]].
+* [[Using Platforms]]
 
 
 ## Sockethub Platform Developers
