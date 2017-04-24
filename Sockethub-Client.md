@@ -100,4 +100,5 @@ If there was an error of some sort, the `failure` event should be triggered.
 # See Also
 * The [activity-streams.js](https://github.com/silverbucket/activity-streams.js) library
 * [Node Connection Manager](https://github.com/silverbucket/node-connection-manager) library 
+* [Using Platforms](https://github.com/sockethub/sockethub/wiki/Using-Platforms)
 * [Creating a Platform](https://github.com/sockethub/sockethub/wiki/Creating-a-Platform)
