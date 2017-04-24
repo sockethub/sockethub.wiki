@@ -96,6 +96,8 @@ If there was an error of some sort, the `failure` event should be triggered.
 
 **NOTE:** It is a rather complicated topic, but if you want to know more about how Sockethub and the Platforms handle the credentials object, session persistence, authentication and security, see the [Node Connection Manager](https://github.com/silverbucket/node-connection-manager) library, [Creating a Platform](https://github.com/sockethub/sockethub/wiki/Creating-a-Platform). 
 
+# Going further
+From here on out, using the client is just a series of sending `message`s and listening for `completed` or `failure` events. To see what kind of messages you can send to the platform you're using, see that platforms documentation (There should be an API.md for each of the platforms, listing the `@type` methods that are implemented, along with example JSON AS objects to use as a starting reference. For a list of links to platforms API.md files, see [Using Platforms](https://github.com/sockethub/sockethub/wiki/Using-Platforms).
 
 # See Also
 * The [activity-streams.js](https://github.com/silverbucket/activity-streams.js) library
