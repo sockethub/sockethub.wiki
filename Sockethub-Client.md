@@ -29,7 +29,7 @@ sc.socket.on('message', function (msg) {
 
 An Activity Object can be thought of as an entity of some sort, the type of entity is defined by the `@type` property (common properties are `room` or `person`). A user is an Activity Object of type `person` and can be created or updated in the same manner, by calling the `sc.ActivityStreams.Object.create` method. 
 
-```javascript:
+```javascript
 sc.ActivityStreams.Object.create({
   '@id': "xmpp://foobar@jabber.org/Home", 
   '@type': "person",
@@ -50,7 +50,7 @@ This will register an object that can then be referenced in shorthand by just th
 
 When you want to connect to a service using Sockethub, in most cases you have to tell Sockethub who you want to connect as. In order to do this, you must first have registered what is known as a "Credential Object" with Sockethub which is stored encrypted using a URI as a key to access it going forward.
 
-```javascript:
+```javascript
 sc.socket.emit('credentials', {
   actor: "xmpp://foobar@jabber.org/Home",
   context: "xmpp", // or whichever platform this credentials object is intended for
@@ -72,7 +72,7 @@ In the above case, you've only had to specify the value of the `@id` string for 
 # Connect
 After you've define the credentials, you should connect to the service, you can do this by sending a message to Sockethub indicating you want to connect:
 
-```javascript:
+```javascript
 sc.socket.emit('message', {
   '@type': 'connect',
   context: 'xmpp',
@@ -82,7 +82,7 @@ sc.socket.emit('message', {
 
 When Sockethub receives the above `connect` message, and a matching credentials store object exists. A connection will be attempted by the XMPP platform, with the results returned on the `completed` event handler.
 
-```javascript:
+```javascript
 sc.socket.on('completed', function (msg) {
   if (msg.type === 'connect') {
     // connect job was completed
