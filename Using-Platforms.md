@@ -2,4 +2,5 @@ Each platform implements a set of JSON Activity Streams 2.0 vocabulary to facili
 
 # Sockethub Platform APIs
 * [IRC platform API documentation](https://github.com/sockethub/sockethub-platform-irc/blob/master/API.md)
+* [Feeds platform API documentation](https://github.com/sockethub/sockethub-platform-feeds/blob/master/API.md)
 * [XMPP platform API documentation](https://github.com/sockethub/sockethub-platform-xmpp/blob/master/API.md)
