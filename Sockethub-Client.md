@@ -72,7 +72,7 @@ In the above case, you've only had to specify the value of the `@id` string for 
 **IMPORTANT:** For details on each-platforms credential object (they all need different information that is specific to the service they are offering) See the respective platforms github repository and `API.md`. A (hopefully up-to-date) list can be found at [Using Platforms](Using-Platforms).
 
 # Connect
-After you've define the credentials, you should connect to the service, you can do this by sending a message to Sockethub indicating you want to connect:
+After you've defined the credentials, you should connect to the service, you can do this by sending a message to Sockethub indicating you want to connect:
 
 ```javascript
 sc.socket.emit('message', {
