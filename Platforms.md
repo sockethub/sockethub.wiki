@@ -1,4 +1,4 @@
-A platform implements a specific protocol, blah blah
+A platform implements a specific protocol
 
 ## Common verbs for platforms
 
