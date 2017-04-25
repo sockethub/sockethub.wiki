@@ -2,7 +2,7 @@ This page offers an introduction to using the Sockethub Client in a Web Applicat
 
 ## Adding/loading the client
 
-To create a Sockethub Client object you must include the `sockethub-client.js` code that *is provided by the sockethub server you wish to connect to*.
+To create a Sockethub Client object you must include the `sockethub-client.js` code that is provided by the sockethub server you wish to connect to.
 
 ```html
 ...
