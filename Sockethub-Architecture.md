@@ -35,7 +35,7 @@ Encrypted job store using the kue node module.
 
 _Caveat: Called "Listener" in the above diagram_
 
-For every new connection a worker is instantiated.
+For every new WebSocket connection a worker is instantiated.
 
 The worker waits for jobs on the Redis queue. When they arrive it passes the job to the correlating platform. It also handles creating session objects, which are passed in during platform initialization. 
 
