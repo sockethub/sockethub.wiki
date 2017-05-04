@@ -12,6 +12,8 @@ There are 5 major components of sockethub. The *core*, the *job queue*, the *wor
 
 ### Core
 
+_Caveat: Called "Dispatcher" in the above diagram_
+
 `lib/sockethub.js`
 
 This file handles the following tasks:
@@ -27,7 +29,11 @@ This file handles the following tasks:
 
 ### Job Queue
 
+Encrypted job store using the kue node module.
+
 ### Worker
+
+_Caveat: Called "Listener" in the above diagram_
 
 For every new connection a worker is instantiated.
 
