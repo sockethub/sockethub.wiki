@@ -57,4 +57,4 @@ For more information see [[Creating a Platform]]
 
 ## Platform support
 
-See the [[https://github.com/sockethub/sockethub/blob/master/README.md](README)] for an up-to-date list of supported platforms.
+See the [https://github.com/sockethub/sockethub/blob/master/README.md](README) for an up-to-date list of supported platforms.
