@@ -29,9 +29,9 @@ This file handles the following tasks:
 
 ### Worker
 
-Currently, for every new connection a worker is instantiated configured. 
+For every new connection a worker is instantiated.
 
-The worker waits for jobs on the redis queue, when they come it passes the job to the correlating platform, it also handles creating session objects which are passed in during platform initialization. 
+The worker waits for jobs on the Redis queue. When they arrive it passes the job to the correlating platform. It also handles creating session objects, which are passed in during platform initialization. 
 
 Job results are sent back to the client either in the form of a completed/failed job, or in the form of a new message (from the platform to the client).
 
