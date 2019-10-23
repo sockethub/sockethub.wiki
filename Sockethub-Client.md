@@ -34,7 +34,7 @@ An Activity Object can be thought of as an entity of some sort, the type of enti
 
 ```javascript
 sc.ActivityStreams.Object.create({
-  '@id': "xmpp://foobar@jabber.org/Home", 
+  '@id': "foobar@jabber.org/Home", 
   '@type': "person",
   displayName: username,
   url: "http://sockethub.org",
@@ -55,7 +55,7 @@ When you want to connect to a service using Sockethub, in most cases you have to
 
 ```javascript
 sc.socket.emit('credentials', {
-  actor: "xmpp://foobar@jabber.org/Home",
+  actor: "foobar@jabber.org/Home",
   context: "xmpp", // or whichever platform this credentials object is intended for
   object: {
     '@type': 'credentials',
@@ -82,7 +82,7 @@ After you have defined the credentials, you can connect to the service (if neces
 sc.socket.emit('message', {
   '@type': 'connect',
   context: 'xmpp',
-  actor: "xmpp://foobar@jabber.org/Home"
+  actor: "foobar@jabber.org/Home"
 });
 ```
 
