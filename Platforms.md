@@ -6,7 +6,7 @@ _These are methods called from the client through 'commands'_
 
 * `subscribe` -- tells the platform that the session is interested in incoming data from this platform, receives "credentials"
 * `unsubscribe` -- stop listening for messages of given creds
-* `message` -- sends the f***ing message
+* `message` -- sends a message to the target, normally a room or a person
 * `presence` -- says "here I am" to the platform (optionally passing details such as status type & message)
 
 ## Other platform methods
