@@ -12,44 +12,36 @@ There are 5 major components of sockethub. The *core*, the *job queue*, the *wor
 
 _Caveat: Called "Dispatcher" in the above diagram_
 
-`lib/sockethub.js`
+`packages/sockethub/src/sockethub.js`
 
 This file handles the following tasks:
 
 * Initializing socket.io
-* Initializing kue (for job queueing) 
+* Initializing `Bull` (for job queueing) 
 * Handle incoming and outgoing messages to/from the client
     - routing through middleware
     - passing to schema validator
     - encrypting/decrypting messages
 * Encrypting and storing credential data
-* Initializing Workers
 
 ### Job Queue
 
-Encrypted job store using the kue node module.
+Encrypted job store using the `Bull` node module.
 
-### Worker
+### PlatformInstance
 
 _Caveat: Called "Listener" in the above diagram_
 
-For every new WebSocket connection a worker is instantiated.
+For every new WebSocket connection + Platform, a PlatformInstance is instantiated.
 
-The worker waits for jobs on the Redis queue. When they arrive it passes the job to the correlating platform. It also handles creating session objects, which are passed in during platform initialization. 
+The instanec waits for jobs on the Redis queue. When they arrive it passes the job to the correlating platform. 
 
 Job results are sent back to the client either in the form of a completed/failed job, or in the form of a new message (from the platform to the client).
 
-### Session
-
-There is a session instance for each unique platform. The Session object contains all of the session-specific configuration and is the only way to access any data given or received for that platform.
-
-Sessions are created by the Worker, and passed in to a platform during it's initialization.
-
-For more information see [[Session Object]]
 
 ### Platforms
 
-The Platforms are pluggable modules which handle all of the details of taking a job (in the form of a JSON Activity Streams onbject) and carrying out the task. In addition any data from the platform to the client must be represented in the form of a JSON Activity Streams object.
+The Platforms are pluggable modules which handle all of the details of taking a job (in the form of a JSON Activity Streams object) and carrying out the task. In addition any data from the platform to the client must be represented in the form of a JSON Activity Streams object.
 
 For more information see [[Creating a Platform]]
 
