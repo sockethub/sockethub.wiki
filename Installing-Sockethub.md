@@ -2,65 +2,63 @@
 
   * redis server
 
-  You will need to have a redis server (version `2.x` or greater) up and running.
-
-  NOTE: **version 2.x** or greater required as Sockethub makes extensive use of the `BLPOP` and `RPUSH` commands.
+  You will need to have a Redis server (version `2.x` or greater, as Sockethub makes extensive use of the `BLPOP` and `RPUSH` commands) up and running.
 
   * node.js
 
   Node.js version `0.10.x` or higher is recommended.
 
+  * lerna.js
+
+The sockethub repo is a monorepo managed by lerna.js, it's recommended to have lerna installed globally:
+
+    npm install -g lerna
+
 ## Install
 
-    ~$ git clone git@github.com:sockethub/sockethub.git
+    git clone git@github.com:sockethub/sockethub.git
 
 ## Setup
 
-    ~$ cd sockethub/
-    [~/sockethub]$ npm install
+    cd sockethub/
+    lerna bootstrap
 
 ### Optional custom config
 
 If you want to make changes to your configuration, copy the default config and make your changes:
 
-    [~/sockethub]$ cp lib/default.json config.json
+    cp packages/sockethub/src/default.json packages/sockethub/config.json
 
 ### Test
 
-    [~/sockethub]$ npm test
+    lerna run test
 
   Verify all tests pass, then you should be good to go.
 
 ### Run
 
-Normally, all you have to do to run sockethub is:
+Normally, all you have to do to run Sockethub is:
 
-    [~/sockethub]$ bin/sockethub
+    lerna run start
 
 However, at least for testing purposes, you may want to run it in debug mode (information logged to console) with examples enabled.
 
-    [~?sockethub]$ DEBUG=sockethub* bin/sockethub --examples
+    lerna run dev
 
-As a shorthand for starting in debug mode, you can also just run:
-
-    npm start
-
-Once sockethub is running, assuming examples are enabled, you can visit `http://localhost:10550/examples/` and try out some basic example apps *(under development)*.
+Once Sockethub is running, assuming examples are enabled, you can visit `http://localhost:10550/examples/` and try out some basic example apps *(examples are extremely basic)*.
 
 ## Accessing Sockethub
 
-* browse to http://localhost:10550/examples/ and play around with the examples
+* Browse to http://localhost:10550/examples/ and play around with the examples
 
-* to let your unhosted web app talk to your sockethub instance, follow [getting started](getting_started.md)
-
-* be aware of http://dev.mensfeld.pl/2012/07/err-unknown-command-blpop-for-resque-redis-and-rails/
+* To let your unhosted web app talk to your Sockethub instance, follow [getting started](getting_started.md)
 
 
 # Further reading
 
-For an architectural overview of sockethub, see [[Architecture Overview]].
+For an architectural overview of Sockethub, see [[Sockethub Architecture]].
 
-For details on using sockethub from your web app, see the [[Sockethub Client Overview]] and  [[Platform Overview]].
+For details on using Sockethub from your web app, see the [[Sockethub Client Overview]] and  [[Platform Overview]].
 
-For creating your own sockethub platform, see [[Creating a Platform]].
+For creating your own Sockethub platform, see [[Creating a Platform]].
 
