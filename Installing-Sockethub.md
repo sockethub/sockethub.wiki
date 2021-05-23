@@ -14,6 +14,8 @@ The sockethub repo is a monorepo managed by lerna.js, it's recommended to have l
 
     npm install -g lerna
 
+ * yarn
+
 ## Install
 
     git clone git@github.com:sockethub/sockethub.git
@@ -39,11 +41,11 @@ If you want to make changes to your configuration, copy the default config and m
 
 Normally, all you have to do to run Sockethub is:
 
-    lerna run start
+    yarn run start
 
 However, at least for testing purposes, you may want to run it in debug mode (information logged to console) with examples enabled.
 
-    lerna run dev
+    yarn run dev
 
 Once Sockethub is running, assuming examples are enabled, you can visit `http://localhost:10550/examples/` and try out some basic example apps *(examples are extremely basic)*.
 
