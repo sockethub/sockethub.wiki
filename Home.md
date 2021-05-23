@@ -24,6 +24,6 @@ going to first have to install Sockethub.
 ## Sockethub Developers
 
 * [[Sockethub Architecture]]
-* [[Platforms]]
+* [[Platforms]], [[Creating a Platform]]
 * [[Activity Streams]]
 
