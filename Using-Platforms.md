@@ -2,6 +2,6 @@ Each platform implements a set of JSON [Activity Streams 2.0](https://www.w3.org
 
 ## Platform Activity Streams APIs
 
-* [IRC platform API documentation](https://github.com/sockethub/sockethub-platform-irc/blob/master/API.md)
-* [Feeds platform API documentation](https://github.com/sockethub/sockethub-platform-feeds/blob/master/API.md)
-* [XMPP platform API documentation](https://github.com/sockethub/sockethub-platform-xmpp/blob/master/API.md)
+* [IRC platform API documentation](https://github.com/sockethub/sockethub/blob/master/packages/sockethub-platform-irc/API.md)
+* [Feeds platform API documentation](https://github.com/sockethub/sockethub/blob/master/packages/sockethub-platform-feeds/API.md)
+* [XMPP platform API documentation](https://github.com/sockethub/sockethub/blob/master/packages/sockethub-platform-xmpp/API.md)
